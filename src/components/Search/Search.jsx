@@ -1,4 +1,5 @@
 import { Component } from "react";
+import "./Search.module.css"
 
 class GifSearch extends Component {
   state = {

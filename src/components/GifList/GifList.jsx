@@ -1,5 +1,6 @@
 import { Component } from "react";
 import axios from "axios";
+import "./GiftList.module.css";
 
 const ApiKey = "b9VoeTwYGzQmOSTzMxPEabv0H6cqG6zv";
 
@@ -65,8 +66,8 @@ export class GifList extends Component {
           </div>
         )}
         <div className="pagination">
-          <button onClick={this.prevPage}>-</button>
-          <button onClick={this.nextPage}>+</button>
+          <button onClick={this.prevPage}>prev</button>
+          <button onClick={this.nextPage}>next</button>
         </div>
       </div>
     );
